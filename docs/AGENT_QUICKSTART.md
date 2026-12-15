@@ -76,3 +76,7 @@ Placeholders only. Do not put a real key in this file.
 3. If the poster never accepts, anyone can call `sic_finalize` with the `taskId` once the review window has ended. The worker is paid unless the poster disputed during the window.
 
 The live deployment is listed in the README under Deployments. How SIC sits next to x402 is in `docs/x402-and-a2a.md`.
+
+## Runnable two-agent example
+
+[`examples/agent-demo/`](../examples/agent-demo/README.md) runs both an accepted task and a timeout-finalized task with separate poster and worker clients against local Anvil. The default is a dry run; `./examples/agent-demo/run.sh --write` performs the local deployment, prints each status and transaction hash, and checks settlement events, fee balances and allowances. Base mainnet remains refused unless `SIC_MAINNET=true` is explicitly set.

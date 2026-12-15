@@ -1,0 +1,24 @@
+{
+  "name": "sic-two-agent-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first two-agent SIC escrow lifecycle demo with settlement assertions.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "tsx agent-demo.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "viem": "2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}
